@@ -13,11 +13,13 @@ class StaticPortfolioRepository implements PortfolioRepository {
           '(Kubernetes, GCP, Azure). Global Grand Prize Winner at Huawei ICT '
           'Competition. Specializing in building high-availability systems '
           'that scale.',
-      resumeUrl: 'https://johnolorunsogo.dev/resume.pdf',
-      profilePhotoUrl: 'https://avatars.githubusercontent.com/johnolorunsogo',
-      email: 'john@olorunsogo.dev',
-      githubLink: 'https://github.com/johnolorunsogo',
-      linkedinLink: 'https://linkedin.com/in/johnolorunsogo',
+      resumeUrl:
+          'https://drive.google.com/uc?export=download&id=1qdSiGiIxLxTUT1004wXiSIiEuAB1Cnla',
+      profilePhotoUrl:
+          'https://drive.google.com/file/d/11SBBldNyEVUfr0Zg1zstE93ytL-2j0Qx/view?usp=sharing',
+      email: 'olorunsogojohn6@gmail.com',
+      githubLink: 'https://github.com/JohnOlorunsogo',
+      linkedinLink: 'https://www.linkedin.com/in/olorunsogo-john/',
     );
   }
 
@@ -36,14 +38,14 @@ class StaticPortfolioRepository implements PortfolioRepository {
         id: 'skill_2',
         category: 'Cloud & DevOps',
         skillName: 'Google Cloud Platform',
-        proficiency: 85,
+        proficiency: 95,
         iconName: 'gcp',
       ),
       Skill(
         id: 'skill_3',
         category: 'Cloud & DevOps',
         skillName: 'Microsoft Azure',
-        proficiency: 85,
+        proficiency: 95,
         iconName: 'azure',
       ),
       Skill(
@@ -57,7 +59,7 @@ class StaticPortfolioRepository implements PortfolioRepository {
         id: 'skill_5',
         category: 'Cloud & DevOps',
         skillName: 'Ansible',
-        proficiency: 80,
+        proficiency: 90,
         iconName: 'ansible',
       ),
       Skill(
@@ -79,14 +81,14 @@ class StaticPortfolioRepository implements PortfolioRepository {
         id: 'skill_8',
         category: 'Mobile & Languages',
         skillName: 'Flutter',
-        proficiency: 95,
+        proficiency: 90,
         iconName: 'flutter',
       ),
       Skill(
         id: 'skill_9',
         category: 'Mobile & Languages',
         skillName: 'Dart',
-        proficiency: 95,
+        proficiency: 90,
         iconName: 'dart',
       ),
       Skill(
@@ -97,18 +99,11 @@ class StaticPortfolioRepository implements PortfolioRepository {
         iconName: 'python',
       ),
       Skill(
-        id: 'skill_11',
-        category: 'Mobile & Languages',
-        skillName: 'JavaScript/TypeScript',
-        proficiency: 80,
-        iconName: 'typescript',
-      ),
-      Skill(
         id: 'skill_12',
         category: 'Mobile & Languages',
-        skillName: 'Go',
-        proficiency: 70,
-        iconName: 'go',
+        skillName: 'Rust',
+        proficiency: 60,
+        iconName: 'rust',
       ),
       // Backend & Database
       Skill(
@@ -131,13 +126,6 @@ class StaticPortfolioRepository implements PortfolioRepository {
         skillName: 'PostgreSQL',
         proficiency: 82,
         iconName: 'postgresql',
-      ),
-      Skill(
-        id: 'skill_16',
-        category: 'Backend & Database',
-        skillName: 'MongoDB',
-        proficiency: 78,
-        iconName: 'mongodb',
       ),
     ];
   }
